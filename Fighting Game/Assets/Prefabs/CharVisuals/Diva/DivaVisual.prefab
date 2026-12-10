@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2810776966072997424}
   - component: {fileID: 6821546421671373189}
   - component: {fileID: 7445154599231271135}
+  - component: {fileID: 1316324973063673990}
   m_Layer: 0
   m_Name: DivaVisual
   m_TagString: Untagged
@@ -214,6 +215,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1316324973063673990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 250968438874482646}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a3f084ce4dffff44b713d450803f7e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1636084628642506375
 GameObject:
   m_ObjectHideFlags: 0

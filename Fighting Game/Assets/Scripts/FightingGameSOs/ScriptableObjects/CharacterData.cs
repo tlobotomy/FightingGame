@@ -250,6 +250,13 @@ namespace FightingGame.ScriptableObjects {
         [Header("Audio")]
         public AudioClip[] HitVoiceClips;
         public AudioClip[] AttackVoiceClips;
+        public AudioClip Footsteps;
+        public AudioClip Dash;
+        public AudioClip Airdash;
+        public AudioClip Jump;
+        public AudioClip Land;
+        public AudioClip Launched;
+        public AudioClip Grounded;
 
         [Header("Colors / Palette")]
         [Tooltip("Alternate color palettes (3S has ~6 per character).")]

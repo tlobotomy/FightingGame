@@ -60,6 +60,7 @@ MonoBehaviour:
     AllowJumpCancel: 0
     AllowJumpCancelOnBlock: 0
     AlwaysSuperCancellable: 1
+  GatlingRoutes: []
   HitboxFrames:
   - StartFrame: 0
     EndFrame: 1
@@ -93,8 +94,8 @@ MonoBehaviour:
   HitEffectPrefab: {fileID: 0}
   WhiffEffectPrefab: {fileID: 0}
   SwingSound: {fileID: 0}
-  HitSound: {fileID: 0}
-  BlockSound: {fileID: 0}
+  HitSound: {fileID: 8300000, guid: e4ccb2f829c2fca43ae1516666de116e, type: 3}
+  BlockSound: {fileID: 8300000, guid: 0e163ffeb1f0a9843974c0d82ad8a1ed, type: 3}
   ProjectilePrefab: {fileID: 0}
   ProjectileSpawnFrame: 0
   ProjectileSpawnOffset: {x: 0, y: 0}

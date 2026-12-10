@@ -482,7 +482,7 @@
                 {
                     "name": "",
                     "id": "0378c111-30ca-459f-823a-ad9a953e9270",
-                    "path": "<Gamepad>/buttonSouth",
+                    "path": "<Gamepad>/dpad/up",
                     "interactions": "",
                     "processors": "",
                     "groups": "Gamepad",
@@ -548,7 +548,7 @@
                 {
                     "name": "",
                     "id": "a8daa4a9-0804-46c9-9b30-6ac66578137d",
-                    "path": "<Gamepad>/buttonEast",
+                    "path": "<Gamepad>/dpad/down",
                     "interactions": "",
                     "processors": "",
                     "groups": "Gamepad",
@@ -580,6 +580,17 @@
                 },
                 {
                     "name": "",
+                    "id": "b1aeceb9-458b-4e5c-972a-6346641c8426",
+                    "path": "<HID::. UNIVERSAL ARCADE FIGHTSTICK F500 ELITE>/trigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Joystick",
+                    "action": "Punch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "91ecca8d-d10b-46cc-b353-0941d8b44ae9",
                     "path": "<Gamepad>/buttonWest",
                     "interactions": "",
@@ -591,8 +602,30 @@
                 },
                 {
                     "name": "",
+                    "id": "177277b8-9b85-4724-bc7a-c2091adbfd38",
+                    "path": "<HID::. UNIVERSAL ARCADE FIGHTSTICK F500 ELITE>/button4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Joystick",
+                    "action": "Kick",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "cc90a5d3-6702-4646-bb1c-5930a2f7ae1d",
                     "path": "<Gamepad>/buttonNorth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Slash",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6110ebb7-e2ea-4495-a2ab-67a8a8c26ed2",
+                    "path": "<HID::. UNIVERSAL ARCADE FIGHTSTICK F500 ELITE>/button5",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -613,12 +646,12 @@
                 },
                 {
                     "name": "",
-                    "id": "9cb59e7c-02e9-471f-84ea-af21570e0743",
-                    "path": "<Gamepad>/rightStick/down",
+                    "id": "dcfe818a-1301-44c4-ab2c-021f1aaaf91b",
+                    "path": "<HID::. UNIVERSAL ARCADE FIGHTSTICK F500 ELITE>/button8",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Dust",
+                    "action": "HeavySlash",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -635,8 +668,8 @@
                 },
                 {
                     "name": "",
-                    "id": "7ce091b0-e9a6-4186-9c03-52e7ae74f980",
-                    "path": "<Gamepad>/rightStickPress",
+                    "id": "b246f975-9eaa-4ab2-977c-dd50a9150051",
+                    "path": "<HID::. UNIVERSAL ARCADE FIGHTSTICK F500 ELITE>/button10",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

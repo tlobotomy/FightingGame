@@ -24,14 +24,14 @@ MonoBehaviour:
   StunDuration: 180
   WalkForwardSpeed: 0.04
   WalkBackwardSpeed: 0.03
-  JumpForwardSpeed: 0.045
-  JumpHeight: 0.12
-  Gravity: 0.02
+  JumpForwardSpeed: 0.1
+  JumpHeight: 0.27
+  Gravity: 0.016
   PreJumpFrames: 3
   JumpLandingFrames: 2
   AirJumps: 1
-  AirJumpHeight: 0.02
-  AirJumpForwardSpeed: 0.3
+  AirJumpHeight: 0.08
+  AirJumpForwardSpeed: 0.6
   AirDashes: 1
   AirDashSpeed: 0.19
   AirDashDuration: 16
@@ -101,6 +101,13 @@ MonoBehaviour:
   FaultlessDefenseCostPerFrame: 50
   HitVoiceClips: []
   AttackVoiceClips: []
+  Footsteps: {fileID: 8300000, guid: 72637dd12a8e075438a24a39b40ae32a, type: 3}
+  Dash: {fileID: 8300000, guid: 3ca3a5472a9ad654f936275e2790fab0, type: 3}
+  Airdash: {fileID: 8300000, guid: 3ca3a5472a9ad654f936275e2790fab0, type: 3}
+  Jump: {fileID: 8300000, guid: 3ca3a5472a9ad654f936275e2790fab0, type: 3}
+  Land: {fileID: 8300000, guid: 72637dd12a8e075438a24a39b40ae32a, type: 3}
+  Launched: {fileID: 0}
+  Grounded: {fileID: 8300000, guid: 0e163ffeb1f0a9843974c0d82ad8a1ed, type: 3}
   ColorPalettes: []
   PillarboxArtScale: 0.8
   PillarboxArtOffsetY: 0

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4265540359309329790}
   - component: {fileID: 1952903545886449399}
   - component: {fileID: 5195829319038806130}
+  - component: {fileID: 8193997656561249800}
   m_Layer: 0
   m_Name: IronMaidenVisual
   m_TagString: Untagged
@@ -129,10 +130,10 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -214,6 +215,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8193997656561249800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 250968438874482646}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a3f084ce4dffff44b713d450803f7e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayFootsteps
 --- !u!1 &5939513938032583769
 GameObject:
   m_ObjectHideFlags: 0

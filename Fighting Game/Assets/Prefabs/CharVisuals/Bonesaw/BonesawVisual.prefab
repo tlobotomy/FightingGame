@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4265540359309329790}
   - component: {fileID: 1952903545886449399}
   - component: {fileID: 7707787263436509374}
+  - component: {fileID: 1721332687882134550}
   m_Layer: 0
   m_Name: BonesawVisual
   m_TagString: Untagged
@@ -214,6 +215,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1721332687882134550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 250968438874482646}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a3f084ce4dffff44b713d450803f7e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayFootsteps
 --- !u!1 &5939513938032583769
 GameObject:
   m_ObjectHideFlags: 0

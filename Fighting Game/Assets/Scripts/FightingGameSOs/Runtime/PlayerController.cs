@@ -42,6 +42,8 @@ namespace FightingGame.Runtime {
         private MoveData[] _specialsSorted;
         private MovesetData _moveset;
 
+        private CharacterData _characterData;
+
         /// <summary>
         /// Back-reference to the match manager for proximity normal lookups.
         /// Set via SetMatchManager() after instantiation.
@@ -963,9 +965,8 @@ namespace FightingGame.Runtime {
             bool holdUp = input.Direction.HasFlag(DirectionInput.Up);
 
             // Forward air dash: double-tap forward (no down/up held)
-            if (holdForward && !holdDown && !holdUp
-                && (_gameFrame - _lastForwardReleaseFrame) <= DASH_INPUT_WINDOW
-                && _lastForwardReleaseFrame > 0) {
+            if (holdForward && !holdDown && !holdUp && (_gameFrame - _lastForwardReleaseFrame) <= DASH_INPUT_WINDOW && _lastForwardReleaseFrame > 0)
+            {
                 _lastForwardReleaseFrame = 0;
                 _airDashesUsed++;
                 _velocityY = 0f; // cancel vertical momentum (GGACR-style float)
@@ -1052,11 +1053,13 @@ namespace FightingGame.Runtime {
                 SetState(PlayerState.WalkForward);
                 transform.position += new Vector3(
                     Character.WalkForwardSpeed * _detector.FacingSign, 0, 0);
+                _audioSource.PlayOneShot(_characterData.Footsteps);
             }
             else if (holdBack) {
                 SetState(PlayerState.WalkBack);
                 transform.position += new Vector3(
                     -Character.WalkBackwardSpeed * _detector.FacingSign, 0, 0);
+                _audioSource.PlayOneShot(_characterData.Footsteps);
             }
             else {
                 SetState(PlayerState.Idle);
